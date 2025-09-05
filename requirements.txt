@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-openai
+langchain-mongodb
+openai
+fastapi
+uvicorn
+python-dotenv
+pymongo
+datasets
+websockets>=10.0
+starlette
+uv
